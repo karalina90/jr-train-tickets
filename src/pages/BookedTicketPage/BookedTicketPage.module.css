@@ -1,0 +1,33 @@
+.bookedTicketPage{
+    background-color: var(--Bg-Grey);
+    flex: 1;
+}
+
+.wrapper{
+    width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: 32px auto 128px auto;
+    align-items: center;
+}
+
+.header > img{
+    height: 109px;
+    margin-bottom: 24px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.header > h2{
+    font-size: 30px;
+    color: rgba(49, 169, 29, 1);
+    font-weight: 500;
+}
+
+
+

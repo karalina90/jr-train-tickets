@@ -1,0 +1,83 @@
+.boardingDetails{
+    width: 100%;
+    min-height: 252px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border: 1px solid var(--Primary-Black-50);
+    border-radius: 10px;
+    padding: 32px 24px;
+    background-color: var(--Primary-Blue-10);
+}
+
+.boardingDetails > h3 {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--Primary-Black);
+}
+
+.trainClass {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.trainClass > p:first-child{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.trainClass > p:last-child{
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--Primary-Blue);
+}
+
+.dateTime {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dateTime > div > p:first-child{
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.dateTime > p{
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--Primary-Grey);
+}
+
+.dateTime > div:last-child{
+    text-align: end;
+}
+
+.travellerDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.travellerDetails > h3{
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--Primary-Black);
+}
+
+.travellerRow{
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.email > p:first-child{
+    text-wrap: nowrap;
+}
+
+.email > p:last-child{
+    text-align: end;
+}

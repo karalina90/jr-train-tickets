@@ -1,0 +1,32 @@
+.reviewBookingForm {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.reviewBookingForm > h3 {
+    font-size: 20px;
+    font-weight: 500;
+    font-family: inherit;
+}
+
+.CodeBaggage{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+.buttonsBlock{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.buttonsBlock > p{
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--Primary-Black-50);
+}

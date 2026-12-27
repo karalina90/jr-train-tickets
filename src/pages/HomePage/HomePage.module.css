@@ -1,0 +1,37 @@
+.home {
+    flex: 1; 
+    width: 100vw;
+    background-image: url('./earth_img.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 900px;
+}
+
+.wrapper{
+    margin: auto;
+    margin-top: 97px;
+    height: 571px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px
+}
+
+.textBlock{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.textBlock h1 {
+    font-size: 82px;
+    font-weight: 700;
+    color: white;
+}
+
+.textBlock p{
+    font-size: 28px;
+    font-weight: 400;
+    color: white;
+}

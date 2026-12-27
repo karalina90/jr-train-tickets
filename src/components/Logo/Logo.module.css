@@ -1,0 +1,17 @@
+.logo{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+
+}
+
+.logo img{
+    width: 73px;
+    height: 51px;
+}
+
+.logo p{
+    font-size: 34px;
+    font-weight: 400;
+}

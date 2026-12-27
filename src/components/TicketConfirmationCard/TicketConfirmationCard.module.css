@@ -1,0 +1,94 @@
+.confirmation{
+    width: 100%;
+    border: 1px solid var(--Primary-Black-50);
+    padding: 32px 24px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tripDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.confirmation_id{
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.train{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.dateTime > div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.dateTime > div > p{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.dateTime > div > p.date{
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.dateTime > div > p.onboard{
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--Primary-Grey);
+}
+
+.travellerDetails{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.travellerDetails > h3 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.fullName{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.otherDetails > p {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--Primary-Black-50);
+}
+
+.email{
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+}
+
+.email > p:first-child{
+    text-wrap: nowrap;
+}
+
+.email > p:last-child{
+    text-align: end;
+}
+
+.total{
+    font-size: 20px;
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+}

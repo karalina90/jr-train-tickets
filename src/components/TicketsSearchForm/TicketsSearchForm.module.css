@@ -1,0 +1,173 @@
+.ticketsForm.homePage {
+    color: white;
+}
+
+.ticketsForm {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 640px;
+    color: var(--Primary-Black);
+}
+
+.ticketsForm > div:first-child {
+    background-color: white;
+    color: var(--Primary-Black);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 24px;
+    border-radius: 10px;
+    height: 34px;
+}
+
+.tripType {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.tripType input[type="radio"] {
+    accent-color: var(--Primary-Blue);
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    cursor: pointer;
+}
+
+.ticketsForm .counterBlock {
+    display: flex;
+    gap: 6px;
+}
+
+.ticketsForm .counter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+.counterValue {
+    width: 31px;
+    text-align: center;
+    cursor: default;
+}
+
+.ticketsForm .counterBlock > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ticketsForm .counterBlock > div img {
+    width: 16px;
+    height: 16px;
+    display: block;
+    cursor: pointer;
+}
+
+
+
+.ticketsForm > div:nth-child(2) select,
+.ticketsForm  > div:nth-child(3) input{
+    padding: 16px 24px;
+    border-radius: 10px;
+    border: none;
+    width: 304px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.ticketsForm > div:nth-child(2) {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.ticketsForm > div:nth-child(2) label {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.ticketsForm > div:nth-child(2) select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.ticketsForm > div:nth-child(2) select:invalid {
+    color: var(--Primary-Grey);
+}
+
+.ticketsForm > div:nth-child(2) select:valid {
+    color: var(--Primary-Black);
+}
+
+.ticketsForm > div:nth-child(2) option {
+    color: var(--Primary-Black);
+}
+
+.ticketsForm > div:nth-child(3) {
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    color: var(--Primary-Black);
+}
+
+.homePage > div:nth-child(3) {
+    color: white;
+}
+
+.ticketsForm > div:nth-child(3) > div {
+    display: flex;
+    gap: 32px;
+}
+
+.ticketsForm > div:nth-child(3) input::placeholder {
+    color: var(--Primary-Grey);
+    font-weight: 400;
+}
+
+.dateWrapper {
+    position: relative;
+}
+
+.dateIcon {
+    position: absolute;
+    left: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+
+.ticketsForm > div:nth-child(3) input {
+    padding-left: 56px;
+    color: var(--Primary-Black);
+}
+
+.ticketsForm > div:nth-child(3) input:disabled {
+    cursor: not-allowed;
+    background-color: var(--Primary-Blue-10);
+}
+
+.ticketsForm > button {
+    background-color: var(--Primary-Blue);
+    width: 640px;
+    height: 62px;
+    color: white;
+    border: none;
+    padding: 16px 0;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 20px;
+    cursor: pointer;
+}

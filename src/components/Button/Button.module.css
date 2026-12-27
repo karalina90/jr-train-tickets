@@ -1,0 +1,23 @@
+.btn {
+    padding: 15px;
+    background-color: var(--Primary-Blue);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: inherit;
+} 
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+ .link {
+    text-decoration: none;
+    color: inherit;
+    
+}

@@ -1,0 +1,64 @@
+.footer {
+    background-color: var(--Primary-Black);
+    color: white;
+    width: 100vw;
+    height: 436px;
+    padding: 64px 64px 128px 64px;
+}
+
+.footer > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.logoBlock{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.logoBlock p {
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.footer img {
+    height: 40px;
+}
+
+
+
+.linksBlock{
+    display: flex;
+    gap: 32px;
+}
+
+.linksBlock > div{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 192px;
+    height: 244px;
+}
+
+.linksBlock h3{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: start;
+    margin-bottom: 10px;
+}
+
+.footerMenu {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+.footer > p {
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 40px;
+}

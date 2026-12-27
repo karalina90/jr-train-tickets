@@ -1,0 +1,24 @@
+.homePage {
+    background-color: var(--Primary-Black);
+    color: white;
+}
+
+.allPages {
+    background-color: var(--Bg-Grey);
+    color: var(--Primary-Black);
+}
+
+header{
+    height: 115px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding-left: 64px;
+    padding-right: 64px;
+}
+

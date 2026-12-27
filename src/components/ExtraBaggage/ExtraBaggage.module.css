@@ -1,0 +1,26 @@
+.extraBaggage{
+    width: 304px;
+    height: 151px;
+    background-color: white;
+    border: 1px solid var(--Primary-Black-50);
+    border-radius: 10px;
+    padding: 32px 24px;
+}
+
+.extraBaggage > p{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.extraBaggage button {
+    margin-top: 16px;
+    width: 142px;
+    height: 41px;
+    border-radius: 10px;
+    background-color: white;
+    border: 1px solid var(--Primary-Blue);
+    font-size: 14px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+}

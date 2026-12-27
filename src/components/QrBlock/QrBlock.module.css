@@ -1,0 +1,15 @@
+.qrBlock{
+    width: 100%;
+    border: 1px solid var(--Primary-Black-50);
+    border-radius: 10px;
+    padding: 32px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

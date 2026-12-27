@@ -1,0 +1,14 @@
+.mealCards{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.viewMore{
+    display: block;
+    width: 100%;
+    text-align: right;
+    text-decoration: none;
+    color: var(--Primary-Blue);
+}
+

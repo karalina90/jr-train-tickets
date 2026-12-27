@@ -1,0 +1,63 @@
+.trainCard{
+    width: 100%;
+    background-color: white;
+    border: 1px solid var(--Primary-Black-50);
+    border-radius: 10px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+}
+
+.trainCard > p:first-child {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.runsOn {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.runsOn > p{
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.runsOn > span {
+    padding: 5px 15px;
+    width: 95px;
+    border: 1px solid var(--Primary-Blue);
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.routeInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.routeInfo > div > p:first-child{
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.routeInfo > div > p:last-child, .routeInfo > div > p:nth-child(2){
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.routeInfo > div:last-child {
+    text-align: end;
+}
+
+.routeInfo > p{
+    font-size: 10px;
+    font-weight: 500;
+    color: var(--Primary-Grey);
+}

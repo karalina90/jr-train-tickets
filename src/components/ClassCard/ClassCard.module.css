@@ -1,0 +1,28 @@
+.classCard{  
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--Primary-Black);
+
+}
+
+
+.classCard > div {
+    width: 160px;
+    height: 92px;
+    border: none;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    padding: 24px 16px;
+}
+
+.classCard > div > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.classCard > div > div:last-child {
+    text-align: right;
+}

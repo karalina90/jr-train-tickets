@@ -1,0 +1,51 @@
+.adBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    
+}
+
+.adCards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 640px;
+    margin: 0 auto;
+}
+
+.adCard {
+    border: none;
+    border-radius: 10px;
+    height: 150px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    font-size: 20px;
+    font-weight: medium;
+    padding-left: 25px;
+    padding-top: 60px;
+    text-decoration: none;
+}
+
+.adCardOcean {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.75), transparent), url('./ocean_img.png');
+    
+}
+
+.adCardTrain {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.75), transparent), url('./train_img.png');
+}
+
+.adText{
+    color: var(--Primary-Black-50);
+    font-size: 12px;
+    font-weight: 400;
+    width: 610px;
+    height: 72px;
+    margin-left: 0;
+
+}
+
+
